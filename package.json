@@ -1,0 +1,12 @@
+{
+  "name": "hw2",
+  "version": "1.0.0",
+  "description": "hw Node.js",
+  "license": "ISC",
+  "author": "Anastasia Ilicheva",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
